@@ -152,7 +152,7 @@
 ### Team Lead, DevOps Engineer (Unite Services) — Intermedia 📣 🌏 🆕
 
 - **工作内容**：统一通信 SaaS **DevOps Team Lead**（Unite 服务线运维与交付）；X **📍 Europe（Dec 8 ~57m）**。IT 运维 leadership；可能有 on-call 与英文会议。网站批次 **超前于 JSON API**，投递以 RemoteOK 卡片跳转为准。
-- **详情 URL**：[X · @RemoteOK（含 RemoteOK 卡片链）](https://x.com/RemoteOK/status/2130212286165877075) · [Intermedia 同批 PM Europe（1138703）](https://remoteok.com/remote-jobs/remote-sr-product-manager-ai-builder-intermedia-1138703)
+- **详情 URL**：[RemoteOK](https://remoteok.com/remote-jobs/remote-team-lead-devops-engineer-unite-services-intermedia-1138758) · [X · @RemoteOK](https://x.com/RemoteOK/status/2130212286165877075)
 
 ### Software Engineer, Developer Relations — Vultr 🌏 📦
 
