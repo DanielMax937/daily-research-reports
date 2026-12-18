@@ -550,6 +550,26 @@
 
 ## 优先级 3 · 其他远程岗
 
+### Licensing Coordinator (Contractor) — Duolingo 🌍 🆕
+
+- **工作内容**：教育产品 **授权许可（Licensing）运营协调**：合作方合同、合规与授权流程（非工程岗）；RemoteOK 站点列表 **🌍 Worldwide · Contract（1139194，~3h 超前，未进 API Top100）**。书面英文协作为主；须核对 **Greenhouse 雇佣国**。
+- **详情 URL**：[RemoteOK](https://remoteok.com/remote-jobs/remote-licensing-coordinator-contractor-duolingo-1139194)
+
+### Creator & Social Marketing Manager — Duolingo 🌏 🆕
+
+- **工作内容**：**亚太区创作者与社交媒体营销**（品牌内容、KOL/社区运营）；RemoteOK **📍Asia（1139125，~7h 超前）**。非 IT 主岗；可能有英文/本地语言内容协作。
+- **详情 URL**：[RemoteOK](https://remoteok.com/remote-jobs/remote-creator-social-marketing-manager-duolingo-1139125)
+
+### Staff AI Product Manager — Lattice 📣 🆕 ⚠️
+
+- **工作内容**：HR SaaS **Staff AI 产品经理**：原型 **Agent 行为**、定义新 AI 产品方向；[@Jobspresso](https://x.com/Jobspresso) **~6h** 曝光，**United States 远程**。产品/Agent 邻域但 **美国雇佣**，大陆通常不适用。
+- **详情 URL**：[Jobspresso](https://jobspresso.co/job/staff-ai-product-manager-lattice/) · [X · @Jobspresso](https://x.com/Jobspresso/status/2133756486723478009)
+
+### Lead UI Designer — Scopely 📣 🆕 ⚠️
+
+- **工作内容**：未公布 F2P 开放世界游戏的 **首个 UI 设计师**（界面与 UX）；Jobspresso **US·Canada**。设计岗，非研发工程。
+- **详情 URL**：[Jobspresso](https://jobspresso.co/job/lead-ui-designer-scopely/) · [X · @Jobspresso](https://x.com/Jobspresso/status/2133758025387192605)
+
 ### Remote Clinical Trial Manager — Syneos Health 🌏 📣 🆕
 
 - **工作内容**：跨国 CRO **临床试验经理（CTM）**：研究中心启动、监查协调、试验运营与合规文档；RemoteOK/X **📍Asia（今日 ~56m 曝光）**。属 **临床运营/项目管理**，非软件研发；需英文书面与跨国协作，口语要求以 JD 为准。
