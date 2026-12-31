@@ -1035,6 +1035,18 @@
 - **工作内容**：为 B2B **邮件基础设施/SaaS** 公司运营多账号 **内容日历、高管人设与获客内容**；**$2,000/月远程承包商**；卡片 **Probably worldwide**，偏好 **拉美（墨西哥–哥伦比亚）**。JD 要求 **Full professional fluency in English and Spanish**（写作、编辑与访谈）→ **口语+西语双流利，归 P4**。**2026-12-29**：仍为 RemoteOK API **#1（1139538）**；@RemoteOK X RSS **仍未镜像该帖**。
 - **详情 URL**：[RemoteOK](https://remoteok.com/remote-jobs/remote-content-orchestrator-mission-inbox-1139538) · [Apply](https://remoteok.com/l/1139538)
 
+### Senior Solutions Engineer — Obsidian Security 🆕 📣
+
+- **原因**：**企业客户技术评估（POC/演示）** 售前工程岗，需大量实时英文客户沟通。
+- **工作内容**：SaaS 安全公司 **Senior SE**，主导大型企业 **技术评估与集成验证**；[@Jobspresso X **12/31 ~00:54 UTC**](https://x.com/Jobspresso/status/2138438451066515504)。
+- **详情 URL**：[Jobspresso](https://jobspresso.co/job/senior-solutions-engineer-obsidian-security/) · [X · @Jobspresso](https://x.com/Jobspresso/status/2138438451066515504)
+
+### Global Healthcare Industry Lead — ElevenLabs 🆕 📣
+
+- **原因**：**行业销售/战略领导**，需与医疗客户及生态伙伴高频英文商务沟通。
+- **工作内容**：语音 AI 公司 **全球医疗健康行业负责人**，制定行业 GTM 与关键客户关系；[@Jobspresso X **12/30 ~23:47 UTC**](https://x.com/Jobspresso/status/2138421581923733581)。
+- **详情 URL**：[Jobspresso](https://jobspresso.co/job/global-healthcare-industry-lead-elevenlabs/) · [X · @Jobspresso](https://x.com/Jobspresso/status/2138421581923733581)
+
 ### Forward-Deployed AI Accelerator (FDA) — Stripe 🆕 📣
 
 - **原因**：**Sales 前线 AI 落地**岗，需与内部销售团队及客户高频口头协作、发现痛点并推动自动化落地；默认 **流利英语商务沟通**。
